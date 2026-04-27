@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.kernel.org/pub/linux/utils/raid/mdadm/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "mdadm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mdadm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fbbdbe166f21fa41826ef5164129f8811b37356efa5870e2229c91629be33c37"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d6d53d3fd2d1ae7d893b535f6b76fbcc4c30c55cc78cd6ee3fae047da676d07e"
+        }
+      ],
+      "purl": "pkg:rpm/mdadm@4.4-1",
+      "type": "library",
+      "version": "4.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9b488f35ed153df99924b5fe41eed380e8512de8f18a118628cacdd681b1d573"
+        }
+      ],
+      "name": "mdadm-4.4.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.kernel.org/pub/linux/utils/raid/mdadm/mdadm-4.4.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mdadm-4.4.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.kernel.org/pub/linux/utils/raid/mdadm/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "mdadm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mdadm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fbbdbe166f21fa41826ef5164129f8811b37356efa5870e2229c91629be33c37"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d6d53d3fd2d1ae7d893b535f6b76fbcc4c30c55cc78cd6ee3fae047da676d07e"
+        }
+      ],
+      "purl": "pkg:rpm/mdadm@4.4-1",
+      "type": "library",
+      "version": "4.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

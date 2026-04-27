@@ -1,0 +1,90 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:mdadm:mdadm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/mdadm@4.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d6d53d3fd2d1ae7d893b535f6b76fbcc4c30c55cc78cd6ee3fae047da676d07e",
+  "metadata_format": 2,
+  "package_dir": "mdadm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/mdadm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "mdadm-4.4.tar.xz",
+        "gost12": "9bd455f54bad4a2c5d88685c6bb08b3a6c3b5cc6fdf8124d57af864bffe905f6",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "mdadm-4.4.tar.xz",
+        "remote_url": "https://www.kernel.org/pub/linux/utils/raid/mdadm/mdadm-4.4.tar.xz",
+        "sha256": "9b488f35ed153df99924b5fe41eed380e8512de8f18a118628cacdd681b1d573",
+        "size": 465860,
+        "token": "https://www.kernel.org/pub/linux/utils/raid/mdadm/mdadm-4.4.tar.xz",
+        "wanted": "mdadm-4.4.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.4-1",
+    "gost12": "f5714abf5d01b1bd110a9f216a3e2e007529b28046d4c6ca3a190cbf137cccf5",
+    "license": "GPL-2.0-only",
+    "name_tag": "mdadm",
+    "preprocessed_sha256": "0808ffe7198bc89a5c3c3cb71fd530a80462e0aa2bb60b5e801b3a8605d42558",
+    "release": "1",
+    "sha256": "fbbdbe166f21fa41826ef5164129f8811b37356efa5870e2229c91629be33c37",
+    "summary": "A utility for managing and monitoring software RAID arrays",
+    "url": "https://www.kernel.org/pub/linux/utils/raid/mdadm/",
+    "version": "4.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.kernel.org"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "mdadm-4.4.tar.xz",
+      "gost12": "9bd455f54bad4a2c5d88685c6bb08b3a6c3b5cc6fdf8124d57af864bffe905f6",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "mdadm-4.4.tar.xz",
+      "remote_url": "https://www.kernel.org/pub/linux/utils/raid/mdadm/mdadm-4.4.tar.xz",
+      "sha256": "9b488f35ed153df99924b5fe41eed380e8512de8f18a118628cacdd681b1d573",
+      "size": 465860,
+      "token": "https://www.kernel.org/pub/linux/utils/raid/mdadm/mdadm-4.4.tar.xz",
+      "wanted": "mdadm-4.4.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "mdadm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.4-1",
+    "name": "mdadm",
+    "release": "1",
+    "version": "4.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "mdadm.spec",
+    "gost12": "f5714abf5d01b1bd110a9f216a3e2e007529b28046d4c6ca3a190cbf137cccf5",
+    "preprocessed_sha256": "0808ffe7198bc89a5c3c3cb71fd530a80462e0aa2bb60b5e801b3a8605d42558",
+    "sha256": "fbbdbe166f21fa41826ef5164129f8811b37356efa5870e2229c91629be33c37"
+  }
+}
